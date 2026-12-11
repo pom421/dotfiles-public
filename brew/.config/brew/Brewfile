@@ -180,7 +180,6 @@ if OS.mac?
   cask "monitorcontrol"
   cask "netnewswire"
   cask "ngrok/ngrok/ngrok"
-  cask "notion"
   cask "obsidian"
   cask "pika"
   cask "postman"

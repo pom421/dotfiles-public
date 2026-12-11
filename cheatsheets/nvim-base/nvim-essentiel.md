@@ -1,6 +1,6 @@
 # Neovim essentiel
 
-*v5 · 2026-11-25* — Page 1/2 · `C-x` = Ctrl+x
+*v6 · 2026-11-28* — Page 1/2 · `C-x` = Ctrl+x
 
 ---
 
@@ -203,7 +203,7 @@ Puis : `d` `c` `y` `>` `U` `u` `~` `:`
 
 Ces 3 marchent aussi dans bash.
 
-### `C-o` + commande : 1 action normale, retour en insertion
+### `C-o` + commande (« Insert Normal », `-- (insert) --`) : 1 action normale, retour en insertion
 
 | Touche | Action |
 |---|---|
